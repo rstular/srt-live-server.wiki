@@ -59,6 +59,12 @@ Specifies the minimum log level of messages to be logged. Must be one of `TRACE`
 log_level info;
 ```
 
+#### pidfile
+
+syntax `pidfile filename`  
+context: srt  
+Location of the PID file. Default is `/tmp/sls/srt_server.pid`.
+
 #### worker_threads
 
 syntax: `worker_threads num_threads`  
