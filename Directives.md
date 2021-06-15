@@ -231,7 +231,7 @@ If the relay receives no data from an upstream server for the duration of the ti
 
 syntax: `upstreams: url1 [url2 url3 ...]`  
 context: relay  
-The space-separated list of URLs of upstream relays.
+The space-separated list of URLs of upstream relays. In an upstream URL, `{stream_name}` indicates the dynamic stream name, which will be inserted instead of the `{stream_name}` placeholder text.
 
 ## Access
 
