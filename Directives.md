@@ -4,6 +4,7 @@
   - [srt](#srt)
   - [log_file](#log-file)
   - [log_level](#log-level)
+  - [pidfile](#pidfile)
   - [worker_threads](#worker-threads)
   - [worker_connections](#worker-connections)
   - [stat_post_url](#stat-post-url)
